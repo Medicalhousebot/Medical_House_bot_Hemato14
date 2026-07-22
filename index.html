@@ -1,0 +1,1338 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>مقدمات بیماری‌های خون - جلسه ۱: ترومبوسایتوپنی، ITP، TTP و HUS</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;600;700;800&display=swap');
+
+    :root {
+      --primary:    #1a237e;
+      --secondary:  #283593;
+      --accent1:    #0277bd;
+      --accent2:    #00838f;
+      --accent3:    #6a1b9a;
+      --accent4:    #ad1457;
+      --accent5:    #e65100;
+      --bg:         #f0f4ff;
+      --card:       #ffffff;
+      --text:       #1a1a2e;
+      --muted:      #546e7a;
+      --border:     #c5cae9;
+      --green:      #1b5e20;
+      --greenlight: #e8f5e9;
+      --redlight:   #ffebee;
+      --red:        #b71c1c;
+      --yellowlight:#fff8e1;
+      --yellow:     #f57f17;
+      --bluelight:  #e3f2fd;
+      --blue:       #0d47a1;
+      --purplelight:#f3e5f5;
+      --purple:     #4a148c;
+      --teallight:  #e0f7fa;
+      --teal:       #006064;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Vazirmatn', Tahoma, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.9;
+      font-size: 15px;
+    }
+
+    /* ===== COVER ===== */
+    .cover {
+      background: linear-gradient(135deg, #1a237e 0%, #283593 40%, #0277bd 100%);
+      color: white;
+      text-align: center;
+      padding: 60px 30px 50px;
+      position: relative;
+      overflow: hidden;
+    }
+    .cover::before {
+      content: '';
+      position: absolute;
+      top: -80px; left: -80px;
+      width: 300px; height: 300px;
+      background: rgba(255,255,255,0.05);
+      border-radius: 50%;
+    }
+    .cover::after {
+      content: '';
+      position: absolute;
+      bottom: -60px; right: -60px;
+      width: 250px; height: 250px;
+      background: rgba(255,255,255,0.05);
+      border-radius: 50%;
+    }
+    .cover .badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.15);
+      border: 1px solid rgba(255,255,255,0.3);
+      border-radius: 50px;
+      padding: 6px 20px;
+      font-size: 13px;
+      letter-spacing: 1px;
+      margin-bottom: 18px;
+    }
+    .cover h1 {
+      font-size: 2.3em;
+      font-weight: 800;
+      margin-bottom: 10px;
+      text-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    }
+    .cover h2 {
+      font-size: 1.25em;
+      font-weight: 400;
+      opacity: 0.95;
+      margin-bottom: 30px;
+    }
+    .cover .meta {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      flex-wrap: wrap;
+    }
+    .cover .meta-item {
+      background: rgba(255,255,255,0.12);
+      border-radius: 12px;
+      padding: 10px 18px;
+      font-size: 13px;
+    }
+    .cover .meta-item span { display: block; font-weight: 700; font-size: 14px; margin-top: 3px; }
+
+    /* ===== TOC ===== */
+    .toc {
+      background: white;
+      margin: 30px auto;
+      max-width: 900px;
+      border-radius: 16px;
+      padding: 30px 35px;
+      box-shadow: 0 4px 20px rgba(26,35,126,0.08);
+      border-right: 5px solid var(--primary);
+    }
+    .toc h3 {
+      font-size: 1.2em;
+      color: var(--primary);
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .toc ol {
+      padding-right: 20px;
+    }
+    .toc ol li {
+      padding: 6px 0;
+      color: var(--accent1);
+      font-weight: 600;
+      font-size: 14px;
+    }
+    .toc ol li a {
+      color: inherit;
+      text-decoration: none;
+      transition: color 0.2s;
+    }
+    .toc ol li a:hover { color: var(--primary); }
+
+    /* ===== MAIN WRAPPER ===== */
+    .main {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 20px 60px;
+    }
+
+    /* ===== SECTION HEADER ===== */
+    .section-header {
+      border-radius: 14px;
+      padding: 18px 25px;
+      margin: 40px 0 20px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: white;
+      font-size: 1.2em;
+      font-weight: 700;
+      box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+    }
+    .section-header .icon {
+      font-size: 1.4em;
+      background: rgba(255,255,255,0.2);
+      border-radius: 50%;
+      width: 44px; height: 44px;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .sh-blue   { background: linear-gradient(135deg, #1565c0, #0288d1); }
+    .sh-purple { background: linear-gradient(135deg, #6a1b9a, #ab47bc); }
+    .sh-teal   { background: linear-gradient(135deg, #00695c, #26a69a); }
+    .sh-red    { background: linear-gradient(135deg, #b71c1c, #ef5350); }
+    .sh-orange { background: linear-gradient(135deg, #e65100, #ff7043); }
+    .sh-green  { background: linear-gradient(135deg, #1b5e20, #43a047); }
+    .sh-indigo { background: linear-gradient(135deg, #283593, #5c6bc0); }
+    .sh-pink   { background: linear-gradient(135deg, #880e4f, #e91e63); }
+    .sh-brown  { background: linear-gradient(135deg, #4e342e, #8d6e63); }
+    .sh-cyan   { background: linear-gradient(135deg, #006064, #00acc1); }
+
+    /* ===== SUBSECTION ===== */
+    .subsection {
+      background: white;
+      border-radius: 12px;
+      padding: 22px 25px;
+      margin-bottom: 20px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+      border-top: 3px solid transparent;
+    }
+    .sub-blue   { border-top-color: #1565c0; }
+    .sub-purple { border-top-color: #6a1b9a; }
+    .sub-teal   { border-top-color: #00695c; }
+    .sub-red    { border-top-color: #b71c1c; }
+    .sub-orange { border-top-color: #e65100; }
+    .sub-green  { border-top-color: #1b5e20; }
+    .sub-indigo { border-top-color: #283593; }
+    .sub-pink   { border-top-color: #880e4f; }
+    .sub-brown  { border-top-color: #4e342e; }
+    .sub-cyan   { border-top-color: #006064; }
+
+    .subsection h4 {
+      font-size: 1.05em;
+      font-weight: 700;
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px dashed var(--border);
+      color: var(--secondary);
+    }
+
+    /* ===== INFO BOX ===== */
+    .infobox {
+      border-radius: 10px;
+      padding: 14px 18px;
+      margin: 14px 0;
+      display: flex;
+      gap: 12px;
+      font-size: 14px;
+    }
+    .infobox .ib-icon { font-size: 1.3em; flex-shrink: 0; margin-top: 1px; }
+    .ib-blue   { background: var(--bluelight);   border-right: 4px solid #1565c0; color: #0d1b5e; }
+    .ib-green  { background: var(--greenlight);  border-right: 4px solid #2e7d32; color: #1b3a1f; }
+    .ib-red    { background: var(--redlight);    border-right: 4px solid #c62828; color: #5c0000; }
+    .ib-yellow { background: var(--yellowlight); border-right: 4px solid #f9a825; color: #4a2c00; }
+    .ib-purple { background: var(--purplelight); border-right: 4px solid #6a1b9a; color: #2d0048; }
+    .ib-teal   { background: var(--teallight);   border-right: 4px solid #006064; color: #003033; }
+
+    /* ===== LIST STYLES ===== */
+    .list-styled {
+      list-style: none;
+      padding: 0;
+      margin: 8px 0;
+    }
+    .list-styled li {
+      padding: 6px 0;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+      font-size: 14px;
+      border-bottom: 1px dotted #e8eaf6;
+    }
+    .list-styled li:last-child { border-bottom: none; }
+    .list-styled li::before {
+      content: '◈';
+      color: var(--accent1);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+    .list-styled.green li::before  { color: #2e7d32; }
+    .list-styled.red li::before    { color: #c62828; }
+    .list-styled.purple li::before { color: #6a1b9a; }
+    .list-styled.teal li::before   { color: #006064; }
+    .list-styled.orange li::before { color: #e65100; }
+
+    .li-content {
+      flex: 1;
+      display: inline;
+      line-height: 1.8;
+      color: var(--text);
+    }
+
+    /* ===== TAGS / PILLS ===== */
+    .tag {
+      display: inline-block;
+      padding: 3px 10px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: 700;
+      margin: 2px 2px;
+    }
+    .tag-blue   { background: #e3f2fd; color: #0d47a1; }
+    .tag-red    { background: #ffebee; color: #b71c1c; }
+    .tag-green  { background: #e8f5e9; color: #1b5e20; }
+    .tag-purple { background: #f3e5f5; color: #4a148c; }
+    .tag-orange { background: #fff3e0; color: #e65100; }
+    .tag-teal   { background: #e0f7fa; color: #006064; }
+    .tag-yellow { background: #fff8e1; color: #f57f17; }
+    .tag-pink   { background: #fce4ec; color: #880e4f; }
+
+    /* ===== TABLE ===== */
+    .table-wrap { overflow-x: auto; margin: 16px 0; border-radius: 10px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+    }
+    table thead tr {
+      background: var(--primary);
+      color: white;
+    }
+    table thead th {
+      padding: 12px 14px;
+      text-align: right;
+      font-weight: 700;
+    }
+    table tbody tr:nth-child(even) { background: #f5f7ff; }
+    table tbody tr:hover { background: #e8eaf6; }
+    table tbody td {
+      padding: 10px 14px;
+      border-bottom: 1px solid #e0e4f8;
+      vertical-align: top;
+    }
+    table tbody tr:last-child td { border-bottom: none; }
+
+    /* ===== HIGHLIGHT BADGE ===== */
+    .hbadge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      background: linear-gradient(135deg, #fff176, #ffee58);
+      color: #4a2c00;
+      border: 1px solid #f9a825;
+      border-radius: 8px;
+      padding: 4px 10px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    /* ===== GRID 2-COL ===== */
+    .grid2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin: 14px 0;
+    }
+    @media(max-width:640px){ .grid2 { grid-template-columns: 1fr; } }
+
+    /* ===== MINI CARD ===== */
+    .mini-card {
+      border-radius: 10px;
+      padding: 14px 16px;
+      font-size: 13.5px;
+    }
+    .mc-blue   { background: #e8eaf6; border-right: 3px solid #3949ab; }
+    .mc-green  { background: #e8f5e9; border-right: 3px solid #388e3c; }
+    .mc-red    { background: #ffebee; border-right: 3px solid #e53935; }
+    .mc-purple { background: #f3e5f5; border-right: 3px solid #8e24aa; }
+    .mc-orange { background: #fff3e0; border-right: 3px solid #f4511e; }
+    .mc-teal   { background: #e0f7fa; border-right: 3px solid #00838f; }
+    .mini-card h5 { font-weight: 700; margin-bottom: 8px; font-size: 14px; }
+
+    /* ===== FOOTER ===== */
+    .footer {
+      background: var(--primary);
+      color: rgba(255,255,255,0.85);
+      text-align: center;
+      padding: 25px;
+      font-size: 13px;
+      margin-top: 60px;
+    }
+
+    /* ===== KEY-VALUE ROW ===== */
+    .kv-row {
+      padding: 8px 0;
+      font-size: 14px;
+      border-bottom: 1px dotted #e0e4f8;
+      line-height: 1.8;
+    }
+    .kv-row:last-child { border-bottom: none; }
+    .kv-key {
+      font-weight: 700;
+      color: var(--secondary);
+      display: inline;
+      margin-left: 6px;
+    }
+    .kv-value {
+      color: var(--text);
+      display: inline;
+    }
+
+    strong.em { color: #b71c1c; }
+    strong.em2 { color: #1565c0; }
+    strong.em3 { color: #2e7d32; }
+    strong.em4 { color: #6a1b9a; }
+
+    /* ===== سیستم تعاملی یادداشت‌های درون‌متنی مینیاتوری ===== */
+    .note-marker {
+      background-color: #ffd54f !important;
+      border: 1px solid #ffb300 !important;
+      color: #000 !important;
+      border-radius: 4px !important;
+      cursor: pointer !important;
+      padding: 1px 4px !important;
+      margin: 0 3px !important;
+      font-size: 11px !important;
+      user-select: none !important;
+      display: inline-block !important;
+      vertical-align: middle !important;
+      font-weight: bold !important;
+      position: relative;
+      animation: notePulse 2s infinite;
+    }
+    @keyframes notePulse {
+      0% { transform: scale(1); }
+      50% { transform: scale(1.15); }
+      100% { transform: scale(1); }
+    }
+
+    /* کدهای CSS خالص جهت سازگاری و نمایش یادداشت در نمایشگر فایل آفلاین iOS */
+    .note-tooltip {
+      display: none;
+      position: absolute;
+      bottom: 125%;
+      right: 0;
+      background: #37474f;
+      color: #ffffff;
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 12px;
+      min-width: 180px;
+      max-width: 250px;
+      z-index: 1000;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.25);
+      white-space: normal;
+      line-height: 1.5;
+      font-weight: normal;
+      text-align: right;
+    }
+    .note-marker:hover .note-tooltip, .note-marker:active .note-tooltip {
+      display: block !important;
+    }
+
+    /* ===== ساختار پنجره مودال مدیریت یادداشت‌ها ===== */
+    .modal-overlay {
+      position: fixed;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(26, 35, 126, 0.5);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      display: none;
+      justify-content: center;
+      align-items: center;
+      z-index: 10000;
+      direction: rtl;
+    }
+    .modal-card {
+      background: white;
+      border-radius: 16px;
+      padding: 24px;
+      width: 90%;
+      max-width: 500px;
+      box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+      border-top: 5px solid var(--primary);
+    }
+    .modal-card h4 {
+      margin-bottom: 14px;
+      color: var(--primary);
+      font-size: 16px;
+      font-weight: bold;
+    }
+    .modal-textarea {
+      width: 100%;
+      height: 120px;
+      padding: 10px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-family: inherit;
+      resize: none;
+      font-size: 14px;
+      margin-bottom: 15px;
+    }
+    .modal-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 10px;
+    }
+    .btn {
+      padding: 8px 16px;
+      border-radius: 8px;
+      font-family: inherit;
+      font-weight: bold;
+      cursor: pointer;
+      border: none;
+      font-size: 13px;
+    }
+    .btn-primary { background: var(--primary); color: white; }
+    .btn-danger { background: var(--red); color: white; }
+    .btn-secondary { background: #eceff1; color: #37474f; }
+
+    /* ===== نوار ابزار تعاملی انتهای صفحه ===== */
+    #highlight-panel {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: white;
+      box-shadow: 0 10px 35px rgba(0,0,0,0.2);
+      border-radius: 50px;
+      padding: 10px 20px;
+      z-index: 999;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      border: 2px solid var(--primary);
+      direction: rtl;
+      width: max-content;
+      max-width: 95%;
+    }
+    #highlight-panel span {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .hl-btn {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      border: 1px solid rgba(0,0,0,0.2);
+      cursor: pointer;
+      transition: transform 0.1s;
+    }
+    .hl-btn:hover { transform: scale(1.15); }
+    .hl-btn-yellow { background-color: #fff59d; }
+    .hl-btn-green  { background-color: #c8e6c9; }
+    .hl-btn-blue   { background-color: #bbdefb; }
+    .hl-btn-pink   { background-color: #f8bbd0; }
+    .panel-action-btn {
+      background: var(--primary);
+      color: white;
+      border: none;
+      padding: 4px 10px;
+      border-radius: 20px;
+      font-size: 11px;
+      font-weight: bold;
+      cursor: pointer;
+      font-family: inherit;
+    }
+    .panel-action-btn-red { background: var(--red); }
+  </style>
+</head>
+<body>
+
+<!-- ===== COVER ===== -->
+<div class="cover">
+  <div class="badge">کورس بیماری‌های خون</div>
+  <h1>مقدمات بیماری‌های خون</h1>
+  <h2>ترومبوسایتوپنی، اختلالات پلاکتی، ITP، TTP و HUS</h2>
+  <div class="meta">
+    <div class="meta-item">استاد مدرس: <span>دکتر واحدیان</span></div>
+    <div class="meta-item">منبع: <span>ربات آرشیو تلگرامی مدیکال هاوس</span></div>
+    <div class="meta-item">برای دریافت فایل های بیشتر به بات تلگرامی مراجعه کنید
+                        
+<a href="https://t.me/Medical_house_bot" target="_blank" style="
+    display: inline-block;
+    padding: 5px 12px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-family: Tahoma, sans-serif;
+    font-weight: bold;">
+    🤖 شروع گفتگو با بات
+</a></div>
+  </div>
+</div>
+
+<!-- ===== TOC ===== -->
+<div class="toc">
+  <h3>📋 فهرست مطالب این جلسه</h3>
+  <ol>
+    <li><a href="#sec1">تعاریف، اتیولوژی و اپروچ اولیه به ترومبوسایتوپنی (Thrombocytopenia)</a></li>
+    <li><a href="#sec2">انواع ترومبوسایتوپنی (عفونی، ایمنی، دارویی و HIT)</a></li>
+    <li><a href="#sec3">ترومبوسایتوپنی ایمنی (ITP) و راهکارهای درمانی</a></li>
+    <li><a href="#sec4">اختلالات عملکرد پلاکت (اکتسابی و ارثی)</a></li>
+    <li><a href="#sec5">ترومبوتیک ترومبوسایتوپپیک پورپورا (TTP)</a></li>
+    <li><a href="#sec6">سندروم اورمیک همولیتیک (HUS)</a></li>
+  </ol>
+</div>
+
+<!-- ===== MAIN WRAPPER ===== -->
+<div class="main">
+
+  <!-- ===================== SECTION 1 ===================== -->
+  <div class="section-header sh-blue" id="sec1">
+    <div class="icon">🩸</div>
+    <div>۱. تعاریف، اتیولوژی و اپروچ اولیه به ترومبوسایتوپنی</div>
+  </div>
+
+  <div class="subsection sub-blue">
+    <h4>تعریف و علل سه گانه اصلی افت پلاکت</h4>
+    <div class="infobox ib-blue">
+      <span class="ib-icon">ℹ️</span>
+      <div>
+        <strong>تعریف ترومبوسایتوپنی (Thrombocytopenia):</strong> به معنای کاهش تعداد پلاکت‌های خون به کمتر از <strong class="em2">۱۵۰,۰۰۰ در هر میلی‌لیتر (μL)</strong> است.
+      </div>
+    </div>
+
+    <p style="margin-bottom: 12px;">اصولاً سه مکانیسم اصلی منجر به اختلال در تعداد پلاکت‌ها می‌گردد:</p>
+    <ul class="list-styled purple">
+      <li><span class="li-content"><strong>۱. کاهش تولید در مغز استخوان (Decreased Production):</strong> ناشی از سرکوب دارویی، عفونت‌ها، آپلازی یا دیسپلازی مغز استخوان.</span></li>
+      <li><span class="li-content"><strong>۲. جداسازی و به دام افتادن طحالی (Sequestration):</strong> به دلیل بزرگی طحال (Splenomegaly) و خروج پلاکت‌ها از گردش خون محیطی.</span></li>
+      <li><span class="li-content"><strong>۳. افزایش تخریب و مصرف پلاکت‌ها (Increased Destruction):</strong> چه در محیط پیرامونی العروقی و چه در طحال (واسطه ایمنی یا غیرایمنی).</span></li>
+    </ul>
+
+    <div class="mini-card mc-teal" style="margin-top:15px;">
+      <h5>🧬 افتراق ارثی و اکتسابی بودن بیماری</h5>
+      <p>اختلال ترومبوسایتوپنی شامل دو دسته <strong>ارثی (Congenital)</strong> و <strong>اکتسابی (Acquired)</strong> است. هرچند ترومبوسایتوپنی ارثی بسیار نادر است، اما وجود <strong class="em4">سابقه خانوادگی مثبت</strong> یا سابقه افت پلاکت و خونریزی‌های قدیمی در سوابق فرد، شک بالینی به فرم‌های ژنتیکی و ارثی را قویاً برمی‌انگیزد.</p>
+    </div>
+  </div>
+
+  <div class="subsection sub-indigo">
+    <h4>الگوریتم تشخیصی و رویکرد آزمایشگاهی (Approach)</h4>
+    <p>وقتی پلاکت فرد پایین گزارش می‌شود، نخستین سوال کلیدی این است: <em>«آیا فقط رده پلاکتی کاهش یافته یا سایر رده‌های سلولی نیز کم شده‌اند؟»</em> به همین دلیل بررسی هم‌زمان <span class="tag tag-blue">Hemoglobin</span> و <span class="tag tag-blue">WBC</span> کاملاً الزامی است:</p>
+
+    <div class="grid2">
+      <div class="mini-card mc-blue">
+        <h5>a) ترومبوسایتوپنی ایزوله (Isolated Thrombocytopenia)</h5>
+        <p>اگر هموگلوبین و گلبول‌های سفید <strong>نرمال</strong> باشند، با Isolated Thrombocytopenia مواجه هستیم. در این حالت اقدامات زیر الزامی است:</p>
+        <ul class="list-styled green" style="font-size:13px;">
+          <li><span class="li-content"><strong>اطمینان از ترومبوسایتوپنی واقعی:</strong> رد ترومبوسایتوپنی کاذب (Pseudothrombocytopenia) ناشی از چسبندگی پلاکتی به گلبول‌های سفید یا تجمع پلاکتی (Platelet Aggregation) ناشی از ماده ضد انعقاد EDTA.</span></li>
+          <li><span class="li-content"><strong>بررسی علل ثانویه:</strong> داروها، عفونت‌ها، علل ایدیوپاتیک، بیماری‌های اتوایمیون و اختلالات ارثی.</span></li>
+          <li><span class="li-content"><strong>ملاحظه سنی مهم:</strong> مواردی از دیسپلازی‌های مغز استخوان وجود دارد که تنها با ترومبوسایتوپنی ایزوله تظاهر می‌کنند (به‌ویژه در افراد بالای ۶۰ سال).</span></li>
+        </ul>
+      </div>
+
+      <div class="mini-card mc-red">
+        <h5>b) اختلال چند رده‌ای (Pancytopenia)</h5>
+        <p>اگر علاوه بر پلاکت، رده‌های سفید یا قرمز نیز غیرطبیعی باشند:</p>
+        <ul class="list-styled red" style="font-size:13px;">
+          <li><span class="li-content">بیمار دچار <strong>پانسیتوپنی (Pancytopenia)</strong> است.</span></li>
+          <li><span class="li-content">اپروچ کاملاً مجزایی دارد.</span></li>
+          <li><span class="li-content">نیازمند <strong>نمونه‌برداری و بی‌وپسی مغز استخوان (Bone Marrow Examination)</strong> است.</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Algorithm Table -->
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>اقدام آزمایشگاهی</th>
+            <th>یافته CBC</th>
+            <th>اقدام تشخیصی بعدی</th>
+            <th>تشخیص‌های مطرح</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>بررسی Hb و WBC</strong></td>
+            <td><span class="tag tag-green">Normal Hb & WBC</span></td>
+            <td>بررسی لام خون محیطی (Peripheral Blood Smear) جهت رد Aggregation</td>
+            <td>دارویی، عفونی، ITP، دیسپلازی ایزوله مغز استخوان (>۶۰ سال)، ارثی</td>
+          </tr>
+          <tr>
+            <td><strong>بررسی Hb و WBC</strong></td>
+            <td><span class="tag tag-red">Abnormal (Pancytopenia)</span></td>
+            <td>نمونه‌برداری مغز استخوان (Bone Marrow Aspiration & Biopsy)</td>
+            <td>آپلازی مغز استخوان، لوسمی‌ها، MDS، سیروز شدید و هایپراسپلنیسم</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="subsection sub-purple">
+    <h4>تظاهرات بالینی و نشانه‌های مخاطی-پوستی</h4>
+    <p>در کاهش واقعی پلاکت، بیمار دچار علائم بالینی خونریزی پوستی-مخاطی ناشی از اختلال در هموستاز اولیه می‌شود:</p>
+
+    <div class="kv-row">
+      <span class="kv-key">پتشی (Petechiae):</span>
+      <span class="kv-value">نقاط خونریزی‌دهنده ریز سوزنی (Pinpoint Hemorrhage) در سطح پوست یا مخاط که <strong class="em">اختصاصاً برای کاهش تعداد پلاکت‌ها (Thrombocytopenia)</strong> است و در اختلالات عملکردی پلاکت دیده نمی‌شود.</span>
+    </div>
+    <div class="kv-row">
+      <span class="kv-key">پورپورا (Purpura):</span>
+      <span class="kv-value">ضایعات ضایعات خونریزی‌دهنده پوست که از پتشی بزرگتر هستند.</span>
+    </div>
+    <div class="kv-row">
+      <span class="kv-key">اکیموز (Ecchymosis):</span>
+      <span class="kv-value">لکه‌ها و کبودی‌های وسیع‌تر خونمردگی زیر پوستی.</span>
+    </div>
+
+    <div class="infobox ib-red">
+      <span class="ib-icon">🚨</span>
+      <div>
+        <strong class="em">علامت خطرساز و پاتوگنومونیک (Wet Purpura / Wet Petechiae):</strong>
+        بروز تاول‌های خونریزی‌دهنده در داخل فضای دهان و مخاط اوروفارنکس یا شبکیه چشم (Retinal Hemorrhage) نشان‌دهنده ترومبوسایتوپنی بسیار شدید بوده و <strong class="em">علامت خطری حیاتی برای احتمال وقوع خونریزی‌های تهدیدکننده حیات</strong> (نظیر خونریزی مغزی CNS، اوروفارنکس و خونریزی‌های رتروپریتونئال) محسوب می‌شود.
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================== SECTION 2 ===================== -->
+  <div class="section-header sh-teal" id="sec2">
+    <div class="icon">💊</div>
+    <div>۲. انواع ترومبوسایتوپنی (عفونی، ایمنی، دارویی و HIT)</div>
+  </div>
+
+  <div class="subsection sub-teal">
+    <h4>ارزیابی معاینه فیزیکی طحال و اتیولوژی عمومی</h4>
+    <div class="infobox ib-yellow">
+      <span class="ib-icon">⚠️</span>
+      <div>
+        <strong style="color:#4a2c00;">شایع‌ترین علت کلی ترومبوسایتوپنی:</strong> <strong class="em">داروها</strong> هستند. تقریباً تمامی داروها (شیمیایی، غیراختصاصی و حتی داروهای گیاهی) می‌توانند منجر به افت پلاکت شوند.
+      </div>
+    </div>
+
+    <p style="margin-top:10px;"><strong>معاینه فیزیکی طحال:</strong> طحال در زیر فضای بین‌دنده‌ای چپ و پشت معده قرار دارد. طحال باید حدود <strong class="em2">۱.۵ تا ۲ برابر بزرگتر از حد طبیعی</strong> شود تا در لمس معاینه‌کننده قابل احساس باشد. در افراد چاق یا دارای نفخ شکمی، لمس دشوار بوده و انجام سونوگرافی شکمی برای بررسی دقیق اسپلنومگالی الزامی است.</p>
+
+    <h5 style="margin-top:20px; font-weight:700; color:var(--secondary);">دسته‌بندی اصلی ترومبوسایتوپنی‌ها:</h5>
+    <ul class="list-styled teal">
+      <li><span class="li-content"><strong>۱. ترومبوسایتوپنی ناشی از عفونت (Infection-induced):</strong> اکثر عفونت‌ها (باکتریایی و به‌ویژه ویروسی) مستقیم یا با ایجاد DIC، بیماری کبدی، تخریب پلاکت، یا تولید سایپوکین‌های سرکوب‌کننده مغز استخوان ایجاد ترومبوسایتوپنی می‌کنند (مانند مونونوکلئوز عفونی، عفونت زودرس Early HIV و دیررس Late HIV، پانسیتوپنی و دیسپلازی).</span></li>
+      <li><span class="li-content"><strong>۲. ترومبوسایتوپنی واسطه‌گری‌شده توسط سیستم ایمنی (Immune-mediated):</strong> در کودکان معمولاً به صورت حاد، متعاقب عفونت ویروسی و خودبه‌خود محدودشونده (طی ۱ تا ۶ هفته) رخ می‌دهد.</span></li>
+      <li><span class="li-content"><strong>۳. ترومبوسایتوپنی القاشده با دارو (Drug-induced):</strong>
+        <br>• <em>داروهای شیمی‌درمانی:</em> سرکوب مستقیم مغز استخوان و کاهش تولید.
+        <br>• <em>داروهای وابسته به آنتی‌بادی:</em> نیمه‌عمر داروها معمولاً ۳ هفته است؛ با قطع دارو علائم طی <strong class="em3">۷ الی ۱۰ روز</strong> برطرف می‌شوند.
+      </span></li>
+    </ul>
+  </div>
+
+  <div class="subsection sub-orange">
+    <h4>۳. ترومبوسایتوپنی القاشده با هپارین (HIT / HITT)</h4>
+    <div class="infobox ib-red">
+      <span class="ib-icon">⚠️</span>
+      <div>
+        <strong>مکانیسم متفاوت و حاد HIT:</strong> در اثر تشکیل آنتی‌بادی علیه کمپلکس هپارین و فاکتور ۴ پلاکتی (<strong class="em">PF4</strong>) ایجاد می‌شود. این پدیده تمایل چسبندگی پلاکت‌ها به جدار عروق را شدیداً افزایش داده و <strong class="em">خطر ترومبوز (Thrombosis) را فوق‌العاده بالا می‌برد</strong>، در حالی که برعکس سایر ترومبوسایتوپنی‌ها خطر خونریزی معمولاً خیلی افزایش نمی‌یابد!
+      </div>
+    </div>
+
+    <p style="margin-bottom:12px;">در حدود ۵۰٪ افرادی که هپارین دریافت می‌کنند این آنتی‌بادی ساخته می‌شود و بخشی از آن‌ها دچار ترومبوز می‌شوند. برای تشخیص HIT از معيار <strong>4T</strong> استفاده می‌شود:</p>
+
+    <div class="grid2">
+      <div class="mini-card mc-orange">
+        <h5>1. Thrombocytopenia</h5>
+        <p>تعداد پلاکت کمتر از ۱۰۰,۰۰۰ یا افت بیش از ۵۰٪ در تعداد پلاکت‌ها.</p>
+      </div>
+      <div class="mini-card mc-orange">
+        <h5>2. Timing</h5>
+        <p>افت پلاکت ۵ تا ۱۰ روز (حداکثر ۱۴ روز) پس از شروع هپارین. (اگر بیمار در ۱۰۰ روز اخیر هپارین گرفته باشد، به دلیل ماندگاری آنتی‌بادی افت پلاکت می‌تواند بلافاصله رخ دهد).</p>
+      </div>
+      <div class="mini-card mc-orange">
+        <h5>3. Thrombosis</h5>
+        <p>بروز ترومبوز وریدی/شریانی یا ضایعات نکروتیک پوستی در محل تزریق.</p>
+      </div>
+      <div class="mini-card mc-orange">
+        <h5>4. oTher causes</h5>
+        <p>عدم وجود سایر علل موجه برای ترومبوسایتوپنی.</p>
+      </div>
+    </div>
+
+    <!-- Table 114-3 -->
+    <div class="table-wrap">
+      <h5 style="margin:10px 0; color:var(--primary);">جدول ۱۱۴-۳: ویژگی‌های ترومبوسایتوپنی القاشده با هپارین (HIT)</h5>
+      <table>
+        <thead>
+          <tr>
+            <th>ویژگی (Feature)</th>
+            <th>جزئیات بالینی (Details)</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Thrombocytopenia</strong></td>
+            <td>تعداد پلاکت <strong class="em">≤100,000/μL</strong> یا افت پلاکتی <strong class="em">≥50%</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Timing</strong></td>
+            <td>افت پلاکت طی <strong class="em2">۵ الی ۱۰ روز</strong> پس از شروع هپارین</td>
+          </tr>
+          <tr>
+            <td><strong>Type of heparin</strong></td>
+            <td>در هپارین معمولی (<strong class="em">UFH</strong>) بسیار شایع‌تر از هپارین با وزن مولکولی پایین (<strong class="em2">LMWH</strong>) است.</td>
+          </tr>
+          <tr>
+            <td><strong>Type of patient</strong></td>
+            <td>در بیماران جراحی > بیماران داخلی؛ بیماران سرطانی (Cancer)؛ در <strong class="em">زنان > مردان</strong></td>
+          </tr>
+          <tr>
+            <td><strong>Thrombosis</strong></td>
+            <td>ترومبوز وریدی (<strong class="em">Venous Thrombosis</strong>) شایع‌تر از ترومبوز شریانی است.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Table 114-4 & Management -->
+    <div class="mini-card mc-red" style="margin-top:15px;">
+      <h5>⛔ اصول حیاتی مدیریت و درمان HIT (Table 114-4):</h5>
+      <ul class="list-styled red" style="font-size:13.5px;">
+        <li><span class="li-content"><strong>قطع فوری تمامی اشکال هپارین:</strong> بلافاصله تمام هپارین‌ها (حتی LMWH) قطع شوند. به دلیل واکنش متقاطع آنتی‌بادی، نباید از LMWH استفاده کرد.</span></li>
+        <li><span class="li-content"><strong>عدم تجویز پلاکت (Contraindicated):</strong> به هیچ وجه تزریق پلاکت انجام نشود زیرا عوارض ترومبوتیک را به شدت تشدید می‌کند!</span></li>
+        <li><span class="li-content"><strong>ممنوعیت وارفارین در فاز حاد:</strong> نباید بلافاصله بیمار را روی وارفارین سوییچ کرد؛ زیرا وارفارین با مهار پروتئین C و S شانس ترومبوز را افزایش می‌دهد. اگر بیمار وارفارین می‌خورده، باید قطع شده و ویتامین K تجویز شود.</span></li>
+        <li><span class="li-content"><strong>سوییچ به ضدانعقادهای مستقیم:</strong> جایگزینی با داروهای اثر مستقیم روی ترومبین (<strong class="em2">Direct Thrombin Inhibitors: Argatroban, Lepirudin, Bivalirudin</strong>) یا مهارکننده مستقیم فاکتور Xa (<strong class="em2">Fondaparinux, Rivaroxaban</strong>).</span></li>
+        <li><span class="li-content"><strong>پایش ترومبوز اندام تحتانی:</strong> بیمار حتماً از نظر ترومبوز عروق عمقی (DVT) در اندام تحتانی بررسی (سونو داپلر) شود.</span></li>
+        <li><span class="li-content"><strong>طول دوره ضدانعقاد:</strong> حداقل تا ۱ ماه پس از قطع هپارین و نرمال شدن پلاکت‌ها (در صورت عدم ترومبوز)؛ و ۳ الی ۶ ماه در صورت اثبات ترومبوز (DVT). پس از استیبل شدن و نرمال شدن پلاکت‌ها می‌توان مجدداً به وارفارین سوییچ کرد.</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ===================== SECTION 3 ===================== -->
+  <div class="section-header sh-purple" id="sec3">
+    <div class="icon">🛡️</div>
+    <div>۳. ترومبوسایتوپنی ایمنی (ITP - Immune Thrombocytopenic Purpura)</div>
+  </div>
+
+  <div class="subsection sub-purple">
+    <h4>پتوفیزیولوژی، علائم و تشخیص ITP</h4>
+    <p>بیماری ITP (که در گذشته Idiopathic Thrombocytopenic Purpura نامیده می‌شد) ناشی از تخریب واسطه‌ای ایمنی پلاکت‌ها یا مهار آزادپذیری پلاکت از مگاکاریوسیت‌ها است.</p>
+
+    <div class="grid2">
+      <div class="mini-card mc-purple">
+        <h5>👶 ITP در کودکان</h5>
+        <p>معمولاً به دنبال یک عفونت ویروسی، به صورت <strong>حاد</strong> بروز کرده و بیماری <strong>خودبه‌خود محدودشونده (Self-limiting)</strong> است.</p>
+      </div>
+      <div class="mini-card mc-purple">
+        <h5>👨‍🦳 ITP در بزرگسالان</h5>
+        <p>معمولاً به صورت <strong>مزمن</strong> بوده و هرچند ممکن است خودبه‌خود خوب شود، اما فرآیند آن چندین ماه طول کشیده و به درمان نیاز دارد.</p>
+      </div>
+    </div>
+
+    <p style="margin-top:10px;"><strong>ITP ثانویه:</strong> گاهی پروسه اتوایمیون ثانویه به بیماری‌های زمینه نظیر لوپوس (SLE)، HIV و هپاتیت C ایجاد می‌شود که درمان آن بر اساس درمان بیماری زمینه‌ای است.</p>
+
+    <div class="mini-card mc-blue" style="margin-top:14px;">
+      <h5>🔍 نکات تشخیصی ITP</h5>
+      <ul class="list-styled blue" style="font-size:13px;">
+        <li><span class="li-content">تست سرولوژیک آنتی‌بادی ضد پلاکت کمک‌کننده نیست؛ تشخیص عمدتاً بر اساس <strong>رد سایر علل (Diagnosis of Exclusion)</strong> با شرح حال و معاینه دقیق است.</span></li>
+        <li><span class="li-content"><strong>بیوپسی مغز استخوان:</strong> فقط در صورتی لازم است که در لام خون محیطی شواهدی از درگیری مغز استخوان (مورفولوژی غیرطبیعی سلول‌ها، واکنشی Leukocytoclastic) وجود داشته باشد یا بیمار به درمان اولیه پاسخ مناسب ندهد.</span></li>
+        <li><span class="li-content">ارزیابی غربالگری از نظر <span class="tag tag-purple">HIV</span>، <span class="tag tag-purple">Hepatitis C</span>، <span class="tag tag-purple">SLE</span> و <span class="tag tag-purple">H. pylori</span> الزامی است.</span></li>
+        <li><span class="li-content"><strong>سندروم ایوانز (Evan's Syndrome):</strong> حضور هم‌زمان ITP و آنمی همولیتیک اتوایمیون (AIHA با تست کومبس مثبت).</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="subsection sub-purple">
+    <h4>الگوریتم درمان ITP و داروهای اصلی</h4>
+    <div class="infobox ib-green">
+      <span class="ib-icon">✅</span>
+      <div>
+        <strong>نکته مهم:</strong> در مواردی که میزان پلاکت بیشتر از <strong class="em3">۳۰,۰۰۰</strong> باشد و بیمار خونریزی نداشته باشد، <strong>نیازی به درمان نیست</strong> و طبق مطالعات روی مورتالیتی تاثیری ندارد.
+      </div>
+    </div>
+
+    <p>درمان بیماران سرپایی بدون علائم خطرساز خونریزی شدید (پلاکت زیر ۵,۰۰۰ بدون خونریزی دهانی/چشمی): <span class="tag tag-green">Prednisolone 1 mg/kg</span> است.</p>
+
+    <h5 style="margin-top:20px; font-weight:700; color:var(--primary);">فهرست خطوط درمانی ITP:</h5>
+
+    <div class="kv-row">
+      <span class="kv-key">۱. آنتی RhD (WinRho / Rhogam):</span>
+      <span class="kv-value">
+        داروی ضد آنتی‌ژن D.
+        <br>• <strong>شرایط مصرف:</strong> حتماً بیمار باید <span class="tag tag-red">Rh مثبت (+Rh)</span> بوده و <span class="tag tag-blue">طحال داشته باشد (Unsplenectomized)</span>. (در افراد Rh منفی یا بدون طحال کاملاً بی‌اثر است).
+        <br>• <strong>مکانیسم:</strong> ایجاد همولیز محدود در طحال جهت درگیر کردن ماکروفاژها و رهاسازی پلاکت‌ها.
+      </span>
+    </div>
+
+    <div class="kv-row">
+      <span class="kv-key">۲. IVIgG (ایمونوگلوبولین وریدی):</span>
+      <span class="kv-value">
+        کاربرد در موارد حاد، اورژانسی و نیازمند افزایش سریع پلاکت.
+        <br>• <strong>مکانیسم:</strong> بلاک گیرنده‌های Fc و تداخل آنتی‌بادی (حتی در صورت عدم وجود طحال نیز موثر است).
+        <br>• <strong>دوز مصرفی:</strong> <strong class="em2">1-2 g/kg total</strong> طی ۱ تا ۵ روز.
+        <br>• <strong>عوارض:</strong> مننژیت آسپتیک (Aseptic meningitis)، مشکلات کلیوی، افزایش حجم مایعات بدن.
+      </span>
+    </div>
+
+    <div class="kv-row">
+      <span class="kv-key">۳. ITP شدید و علامت‌دار (بستری):</span>
+      <span class="kv-value">بستری در بیمارستان و دریافت درمان ترکیبی دوز بالای گلوکوکورتیکوئیدها (پالس دگزامتازون یا پالس متیل‌پردنیزولون) به همراه هم‌زمان IVIgG یا Anti-D برای سرکوب سریع سیستم ایمنی.</span>
+    </div>
+
+    <div class="kv-row">
+      <span class="kv-key">۴. ریتوکسیماب (Rituximab):</span>
+      <span class="kv-value">آنتی‌بادی ضد <strong class="em4">CD20</strong> که سلول‌های B تولیدکننده آنتی‌بادی را نابود می‌کند. اثربخشی آن با تاخیر (۱ الی ۲ ماه) ظاهر شده اما بهبودی طولانی‌مدت ایجاد می‌کند (در ۳۰٪ بیماران موثر و در ۷۰٪ احتمال عود وجود دارد).</span>
+    </div>
+
+    <div class="kv-row">
+      <span class="kv-key">۵. آگونیست‌های TPO:</span>
+      <span class="kv-value">
+        • <strong>Romiplostim:</strong> تزریق زیرجلدی (بیشتر بزرگسالان).
+        <br>• <strong>Eltrombopag:</strong> خوراکی (بچه ها و بزرگسالان).
+        <br>• <strong>مکانیسم:</strong> تحریک تولید پلاکت. کاربرد قبل و بعد از اسپلنکتومی. (سطح TPO سرم در ITP برخلاف تصور نرمال است).
+      </span>
+    </div>
+
+    <div class="kv-row">
+      <span class="kv-key">۶. اسپلنکتومی (Splenectomy):</span>
+      <span class="kv-value">
+        خط دوم اصلی درمان در عود پس از قطع گلوکوکورتیکوئیدها.
+        <br>• <strong>موفقیت:</strong> ۷۰ تا ۷۵ درصد موارد.
+        <br>• <strong>زمان‌بندی:</strong> باید حدود <strong class="em">۳ ماه تا ۱ سال صبوری کرد (Persistent ITP)</strong> و اسپلنکتومی را به تاخیر انداخت تا احتمال بهبودی خودبه‌خود ارزیابی شود.
+        <br>• <strong>واکسیناسیون الزامی:</strong> تزریق واکسن علیه باکتری‌های کپسول‌دار (هموفیلوس آنفلوآنزا، پنوموکوک و مننگوکوک) قبل از جراحی.
+        <br>• <strong>علت عود پس از جراحی:</strong> وجود طحال‌های فرعی (Accessory Spleen).
+      </span>
+    </div>
+  </div>
+
+  <!-- ===================== SECTION 4 ===================== -->
+  <div class="section-header sh-indigo" id="sec4">
+    <div class="icon">🔬</div>
+    <div>۴. اختلالات عملکرد پلاکت (Acquired & Inherited Platelet Disorders)</div>
+  </div>
+
+  <div class="subsection sub-indigo">
+    <h4>الف) اختلالات اکتسابی عملکرد پلاکت (Acquired Disorders)</h4>
+    <p>در این حالت تعداد پلاکت‌ها نرمال است ولی کارایی آن‌ها افت کرده و منجر به خونریزی می‌شود:</p>
+    <ul class="list-styled orange">
+      <li><span class="li-content"><strong>داروها (شایع‌ترین علت):</strong> داروهای ضدپلاکت مانند NSAIDها، آسپیرین و... اختلال عملکرد و خونریزی ایجاد می‌کنند.</span></li>
+      <li><span class="li-content"><strong>بیماری اورمی (Uremia):</strong> اورمی باعث اختلال در adhesion، aggregation و عملکرد پلاکت می‌شود.</span></li>
+    </ul>
+
+    <div class="mini-card mc-blue" style="margin-top:10px;">
+      <h5>🩹 درمان اختلال عملکرد پلاکتی در بیماران اورمیک:</h5>
+      <p>انجام دیالیز، افزایش هماتوکریت به <strong class="em2">۲۷ تا ۳۲ درصد</strong>، استفاده از داروی <span class="tag tag-blue">DDAVP</span> یا استفاده از استروژن کونژوگه.</p>
+    </div>
+  </div>
+
+  <div class="subsection sub-indigo">
+    <h4>ب) اختلالات ترومبوسایتوپنی و عملکردی ارثی</h4>
+    <div class="grid2">
+      <div class="mini-card mc-purple">
+        <h5>🧬 سندروم‌های اتوزومال</h5>
+        <ul class="list-styled purple" style="font-size:13px;">
+          <li><span class="li-content"><strong>سندروم TAR (Thrombocytopenia Absent Radii):</strong> ترومبوسایتوپنی همراه عدم تشکیل استخوان رادیوس ساعد.</span></li>
+          <li><span class="li-content"><strong>سندروم برنارد سولیر (Bernard-Soulier):</strong> اختلال در رسپتور <strong class="em4">Gp Ib-IX-V</strong> (گیرنده چسبندگی پلاکت به فاکتور فون‌ویلبراند VWF).</span></li>
+        </ul>
+      </div>
+
+      <div class="mini-card mc-purple">
+        <h5>🧬 سندروم‌های وابسته به X</h5>
+        <ul class="list-styled purple" style="font-size:13px;">
+          <li><span class="li-content"><strong>سندروم ویسکوت آلدریچ (Wiskott-Aldrich Syndrome).</strong></span></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="mini-card mc-teal" style="margin-top:12px;">
+      <h5>💉 مدیریت و درمان اختلالات ارثی عملکرد پلاکت:</h5>
+      <ul class="list-styled teal" style="font-size:13px;">
+        <li><span class="li-content"><strong>DDAVP:</strong> باعث افزایش سطح پلاسمایی VWF و فاکتور VIII می‌شود.</span></li>
+        <li><span class="li-content"><strong>داروهای ضد فیبرینولیتیک:</strong> نظیر ترانگزامیک اسید (Tranexamic acid) یا آمینوکاپروئیک اسید (Aminocaproic acid) به تنهایی یا همراه DDAVP.</span></li>
+        <li><span class="li-content"><strong>تزریق پلاکت:</strong> در صورت خونریزی فعال. (توجه: تزریق مداوم پلاکت باعث Alloimmunization می‌شود؛ لذا حتماً باید از فرآورده پلاکتی <strong class="em2">HLA-matched Leuko-depleted</strong> استفاده شود).</span></li>
+      </ul>
+    </div>
+  </div>
+
+  <!-- ===================== SECTION 5 ===================== -->
+  <div class="section-header sh-red" id="sec5">
+    <div class="icon">🩸</div>
+    <div>۵. ترومبوتیک ترومبوسایتوپپیک پورپورا (TTP)</div>
+  </div>
+
+  <div class="subsection sub-red">
+    <h4>پتوفیزیولوژی، پنتاد تشخیصی و آزمایش‌ها</h4>
+    <p>مرض TTP یک نوع <strong>Microangiopathic Hemolytic Anemia (MAHA)</strong> است که به صورت ترومبوسایتوپنی همراه آنمی همولیتیک، حضور شیستوسیت‌ها (<strong class="em">Schistocytes / Fragmented RBC</strong>) و ترومبوز عروق کوچک (Microvascular thrombosis) بروز می‌کند.</p>
+
+    <div class="infobox ib-yellow">
+      <span class="ib-icon">⚡</span>
+      <div>
+        <strong>تفاوت حیاتی DIC با TTP و HUS:</strong> در DIC کوآگولوپاتی غالب است و آزمایش‌های <strong class="em">PT و PTT افزایش یافته و مختل هستند</strong>، اما در TTP و HUS آزمایش‌های PT و PTT <strong class="em3">کاملاً نرمال</strong> هستند!
+      </div>
+    </div>
+
+    <h5 style="margin-top:15px; font-weight:700; color:var(--red);">✋ پنتاد کلاسیک TTP (Pentad):</h5>
+    <div class="grid2">
+      <div class="mini-card mc-red"><strong>۱. Microangiopathic Hemolytic Anemia</strong></div>
+      <div class="mini-card mc-red"><strong>۲. Thrombocytopenia</strong></div>
+      <div class="mini-card mc-red"><strong>۳. Renal Failure (نارسایی کلیه)</strong></div>
+      <div class="mini-card mc-red"><strong>۴. Neurologic Signs (علائم نورولوژیک)</strong></div>
+    </div>
+    <div class="mini-card mc-red" style="margin-top:-6px;"><strong>۵. Fever (تب)</strong></div>
+
+    <p style="margin-top:12px; font-size:13.5px;"><em>میزان مرگ‌ومیر پنتاد بدون درمان ۸۵ تا ۱۰۰ درصد است، اما با انجام تعویض پلاسما (Plasma Exchange) میزان مورتالیتی به کمتر از ۱۰ تا ۳۰ درصد کاهش می‌یابد.</em></p>
+
+    <!-- Lab tests table -->
+    <div class="table-wrap">
+      <h5 style="margin:10px 0; color:var(--primary);">یافته‌های آزمایشگاهی تاییدکننده همولیز مکانیکی در TTP:</h5>
+      <table>
+        <thead>
+          <tr>
+            <th>تست آزمایشگاهی</th>
+            <th>تغییرات در TTP</th>
+            <th>مفهوم بالینی</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>LDH</strong></td>
+            <td><span class="tag tag-red">افزایش شدید</span></td>
+            <td>ناشی از لیز سلولی و ایسکمی بافتی</td>
+          </tr>
+          <tr>
+            <td><strong>بیلی‌روبین</strong></td>
+            <td><span class="tag tag-orange">افزایش بیلی‌روبین غیرمستقیم</span></td>
+            <td>تجزیه هموگلوبین ناشی از همولیز</td>
+          </tr>
+          <tr>
+            <td><strong>هاپتوگلوبین (Haptoglobin)</strong></td>
+            <td><span class="tag tag-red">کاهش شدید</span></td>
+            <td>اتصال به هموگلوبین آزاد در پلاسما</td>
+          </tr>
+          <tr>
+            <td><strong>شمارش رتیکولوسیت</strong></td>
+            <td><span class="tag tag-green">افزایش (Reticulocytosis)</span></td>
+            <td>پاسخ جبرانی مغز استخوان</td>
+          </tr>
+          <tr>
+            <td><strong>تست کومبس (Coombs Test)</strong></td>
+            <td><span class="tag tag-blue">منفی (Negative)</span></td>
+            <td>نشان‌دهنده تخریب مکانیکی (غیرایمنی)</td>
+          </tr>
+          <tr>
+            <td><strong>لام خون محیطی (PBS)</strong></td>
+            <td><span class="tag tag-purple">Schistocyte + Polychromasia</span></td>
+            <td>دیدن شیستوسیت و RBC هسته‌دار (Nucleated RBC)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h5 style="margin-top:15px; font-weight:700; color:var(--secondary);">اتیولوژی و پاتوژنز مولکولی TTP:</h5>
+    <p>علل بروز TTP شامل موارد <strong>ایدیوپاتیک/اتوایمیون (شایع‌تر در زنان)</strong>، ثانویه به عفونت (<span class="tag tag-blue">HIV</span>)، بارداری، یا القاشده با دارو (<span class="tag tag-purple">Ticlopidine, Clopidogrel, Cyclosporine, Mitomycin C, Tacrolimus, Quinine</span>) است.</p>
+
+    <div class="mini-card mc-teal" style="margin-top:10px;">
+      <h5>🧬 آنزیم ADAMTS13 و VWF:</h5>
+      <p>فاکتور فون‌ویلبراند (VWF) به صورت مولکول‌های بسیار درشت (Ultra-large VWF multimers) ترشح می‌شود. آنزیم متالوپروتئیناز <strong class="em2">ADAMTS13</strong> روی VWF نشسته و آن را می‌شکند تا چسبندگی پلاکتی مهار شود. کمبود ارثی یا وجود آنتی‌بادی مهارکننده علیه ADAMTS13 باعث ماندگاری مولکول‌های درشت VWF، چسبندگی شدید پلاکت‌ها و ایجاد لخته‌های مویرگی (TTP) می‌شود.</p>
+    </div>
+  </div>
+
+  <div class="subsection sub-red">
+    <h4>مدیریت و درمان TTP</h4>
+    <ul class="list-styled red">
+      <li><span class="li-content"><strong>۱. تعویض پلاسما (Plasma Exchange - PEX):</strong> اساس اصلی درمان (خارج کردن آنتی‌بادی‌ها و تامین آنزیم ADAMTS13). درمان تا نرمال شدن پلاکت‌ها و برطرف شدن همولیز ادامه یافته و حداقل ۲ روز پس از نرمال شدن حفظ و سپس قطع می‌شود. در صورت عدم پاسخ مناسب، <strong class="em2">Glucocorticoids</strong> اضافه می‌شود.</span></li>
+      <li><span class="li-content"><strong>۲. داروهای ایمونومودولاتور (در موارد مقاوم/عودکننده):</strong>
+        <br>• <span class="tag tag-purple">Vincristine</span>
+        <br>• <span class="tag tag-purple">Rituximab</span> همراه با اسپلنکتومی (جهت نابودی سلول‌های B تولیدکننده آنتی‌بادی).
+      </span></li>
+    </ul>
+    <p style="font-size:13px; color:var(--muted); margin-top:8px;">* میزان عود (Relapse) در ۲۵ تا ۴۵ درصد بیماران طی ماه اول remission رخ می‌دهد.</p>
+  </div>
+
+  <!-- ===================== SECTION 6 ===================== -->
+  <div class="section-header sh-cyan" id="sec6">
+    <div class="icon">🧪</div>
+    <div>۶. سندروم اورمیک همولیتیک (HUS)</div>
+  </div>
+
+  <div class="subsection sub-cyan">
+    <h4>تعریف، علل و اصول درمانی HUS</h4>
+    <div class="infobox ib-teal">
+      <span class="ib-icon">ℹ️</span>
+      <div>
+        <strong>تعریف HUS:</strong> به صورت آنمی همولیتیک میکروآنژیوپاتیک (MAHA) + ترومبوسایتوپنی + <strong class="em">نارسایی حاد کلیه (Acute Renal Failure)</strong> بروز می‌کند. (تفاوت با TTP: بیماری TTP سیستمیک‌تر است، ولی HUS موضعی‌تر بوده و عمدتاً در کلیه لوکالیزه است).
+      </div>
+    </div>
+
+    <h5 style="margin-top:15px; font-weight:700; color:var(--secondary);">علل بروز HUS:</h5>
+    <ul class="list-styled teal">
+      <li><span class="li-content"><strong>۱. HUS اسهالی (STEC-HUS):</strong> متعاقب اسهال ناشی از باکتری <em>E. coli</em> سویه <strong class="em">O157:H7</strong> (تولیدکننده شیگاتوکسین).</span></li>
+      <li><span class="li-content"><strong>۲. HUS غیر اسهالی / ارثی (Atypical HUS):</strong> بدون سابقه اسهال، ناشی از اختلال ژنتیکی در سیستم کمپلمان.</span></li>
+    </ul>
+
+    <div class="grid2" style="margin-top:15px;">
+      <div class="mini-card mc-teal">
+        <h5>🏥 درمان HUS اسهالی (STEC)</h5>
+        <p>درمان عمدتاً <strong class="em3">Supportive (حمایتی)</strong> است. باید اسهال و علائم کنترل شود. ممکن است تا ۴۰٪ بیماران (به‌ویژه کودکان) به دیالیز حاد نیاز پیدا کنند. میزان مورتالیتی کمتر از ۵٪ است. تعویض پلاسما (PEX) اثر زیادی ندارد.</p>
+      </div>
+
+      <div class="mini-card mc-red">
+        <h5>🧬 درمان Atypical HUS</h5>
+        <p>مورتالیتی نوع غیر اسهالی حدود ۲۶٪ است. در این بیماران به دلیل اختلال ارثی کمپلمان، داروی آنتی‌بادی ضد C5 به نام <strong class="em2">Eculizumab</strong> درمان اختصاصی و نجات‌بخش است.</p>
+      </div>
+    </div>
+  </div>
+
+</div> <!-- END MAIN -->
+
+<!-- ===================== FOOTER ===================== -->
+<div class="footer">
+    <div class="meta-item">برای دریافت فایل های بیشتر به بات تلگرامی مراجعه کنید
+                        
+<a href="https://t.me/Medical_house_bot" target="_blank" style="
+    display: inline-block;
+    padding: 5px 12px;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-family: Tahoma, sans-serif;
+    font-weight: bold;">
+    🤖 شروع گفتگو با بات
+</a></div>
+</div>
+
+<!-- ===== نوار شناور ابزار چند پلتفرمی ===== -->
+<div id="highlight-panel">
+  <span>🖍️ ابزار مطالعه:</span>
+  <button class="hl-btn hl-btn-yellow" onclick="applyColorHighlight('#fff59d')" title="زرد"></button>
+  <button class="hl-btn hl-btn-green" onclick="applyColorHighlight('#c8e6c9')" title="سبز"></button>
+  <button class="hl-btn hl-btn-blue" onclick="applyColorHighlight('#bbdefb')" title="آبی"></button>
+  <button class="hl-btn hl-btn-pink" onclick="applyColorHighlight('#f8bbd0')" title="صورتی"></button>
+  <button class="panel-action-btn" onclick="addNoteAtSelection()">📝 یادداشت</button>
+  <button class="panel-action-btn" onclick="viewAllNotes()">🔍 لیست یادداشت‌ها</button>
+  <button class="panel-action-btn panel-action-btn-red" onclick="clearSelectedHighlight()">❌ پاک‌کردن</button>
+  <button class="panel-action-btn" style="background:#2e7d32;" onclick="exportModifiedHTML()">📥 خروجی گرفتن از فایل</button>
+</div>
+
+<!-- پنجره مودال ثبت/ویرایش یادداشت -->
+<div class="modal-overlay" id="note-edit-modal">
+  <div class="modal-card">
+    <h4 id="modal-title">ثبت یادداشت جدید در این محل</h4>
+    <textarea class="modal-textarea" id="modal-note-input" placeholder="نکته مهم کلاسی خود را جهت مرور سریع بنویسید..."></textarea>
+    <div class="modal-actions">
+      <button class="btn btn-primary" onclick="saveNoteChanges()">💾 ذخیره تغییرات</button>
+      <button class="btn btn-danger" id="btn-delete-note" onclick="deleteActiveNote()">❌ حذف یادداشت</button>
+      <button class="btn btn-secondary" onclick="closeNoteModal()">انصراف</button>
+    </div>
+  </div>
+</div>
+
+<!-- پنجره مودال لیست همه‌ی یادداشت‌ها -->
+<div class="modal-overlay" id="all-notes-modal">
+  <div class="modal-card" style="max-height: 80%; overflow-y: auto; max-width: 600px;">
+    <h4>📋 تمام یادداشت‌های ثبت‌شده شما</h4>
+    <div id="all-notes-list" style="margin-bottom: 20px;">
+      <!-- لیست پویا به صورت خودکار پر خواهد شد -->
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-secondary" onclick="closeAllNotesModal()">بستن پنجره</button>
+    </div>
+  </div>
+</div>
+
+<!-- ===== SCRIPTS ===== -->
+<script>
+  const storageStateKey = "gi_pharma_session1_hematology_interactive_state";
+  let savedRange = null; 
+  let activeMarker = null;
+
+  document.addEventListener("DOMContentLoaded", () => {
+    loadPageState();
+  });
+
+  function savePageState() {
+    const mainHTML = document.querySelector('.main').innerHTML;
+    localStorage.setItem(storageStateKey, mainHTML);
+  }
+
+  function loadPageState() {
+    const savedHTML = localStorage.getItem(storageStateKey);
+    if (savedHTML) {
+      document.querySelector('.main').innerHTML = savedHTML;
+    }
+  }
+
+  function applyColorHighlight(colorHex) {
+    const selection = window.getSelection();
+    if (!selection.rangeCount || selection.isCollapsed) {
+      alert("لطفاً ابتدا متنی از جزوه را با ماوس یا لمس طولانی انتخاب کنید.");
+      return;
+    }
+
+    const main = document.querySelector('.main');
+    const originalEditable = main.contentEditable;
+    
+    main.contentEditable = "true";
+    
+    try {
+      document.execCommand("styleWithCSS", false, true);
+      document.execCommand("backColor", false, colorHex);
+    } catch (e) {
+      console.error("خطای هایلایت:", e);
+    }
+    
+    main.contentEditable = originalEditable;
+    selection.removeAllRanges();
+    savePageState();
+  }
+
+  function clearSelectedHighlight() {
+    applyColorHighlight('transparent');
+  }
+
+  function addNoteAtSelection() {
+    const selection = window.getSelection();
+    if (!selection.rangeCount || selection.isCollapsed) {
+      alert("لطفاً ابتدا بخشی از متن را با کشیدن انگشت یا ماوس انتخاب کنید تا یادداشت به آنجا متصل شود.");
+      return;
+    }
+
+    savedRange = selection.getRangeAt(0).cloneRange();
+    
+    activeMarker = null; 
+    document.getElementById("modal-title").innerText = "ثبت یادداشت جدید در این محل";
+    document.getElementById("modal-note-input").value = "";
+    document.getElementById("btn-delete-note").style.display = "none";
+    document.getElementById("note-edit-modal").style.display = "flex";
+  }
+
+  function saveNoteChanges() {
+    const text = document.getElementById("modal-note-input").value.trim();
+    if (!text) {
+      alert("لطفاً متن یادداشت را وارد کنید.");
+      return;
+    }
+
+    if (activeMarker === null) {
+      if (savedRange) {
+        const marker = document.createElement("span");
+        marker.className = "note-marker";
+        marker.setAttribute("data-note", text);
+        marker.innerHTML = `📝<span class="note-tooltip">${escapeHTML(text)}</span>`;
+        marker.contentEditable = "false";
+        
+        try {
+          savedRange.collapse(false);
+          savedRange.insertNode(marker);
+        } catch (e) {
+          console.error("Error inserting marker:", e);
+          alert("امکان درج یادداشت در این بخش به دلیل تداخل تگ‌ها وجود ندارد. لطفا متن ساده‌تری را انتخاب کنید.");
+        }
+        savedRange = null;
+      } else {
+        alert("محدوده متن انتخاب شده معتبر نیست. لطفاً مجدداً متن را انتخاب کنید.");
+        return;
+      }
+    } else {
+      activeMarker.setAttribute("data-note", text);
+      activeMarker.innerHTML = `📝<span class="note-tooltip">${escapeHTML(text)}</span>`;
+    }
+
+    closeNoteModal();
+    savePageState();
+  }
+
+  function deleteActiveNote() {
+    if (activeMarker && confirm("آیا مایل به حذف این یادداشت هستید؟")) {
+      activeMarker.remove();
+      closeNoteModal();
+      savePageState();
+    }
+  }
+
+  function closeNoteModal() {
+    document.getElementById("note-edit-modal").style.display = "none";
+    activeMarker = null;
+    savedRange = null;
+  }
+
+  document.addEventListener("click", (e) => {
+    if (e.target.classList.contains("note-marker")) {
+      activeMarker = e.target;
+      const savedText = activeMarker.getAttribute("data-note") || "";
+      document.getElementById("modal-title").innerText = "مشاهده و ویرایش یادداشت";
+      document.getElementById("modal-note-input").value = savedText;
+      document.getElementById("btn-delete-note").style.display = "inline-block";
+      document.getElementById("note-edit-modal").style.display = "flex";
+    }
+  });
+
+  function viewAllNotes() {
+    const markers = document.querySelectorAll(".note-marker");
+    const listContainer = document.getElementById("all-notes-list");
+    listContainer.innerHTML = "";
+
+    if (markers.length === 0) {
+      listContainer.innerHTML = '<p style="text-align:center; color:var(--muted); font-size:14px; padding:20px 0;">هیچ یادداشتی در کل متن ثبت نشده است.</p>';
+      document.getElementById("all-notes-modal").style.display = "flex";
+      return;
+    }
+
+    markers.forEach((marker, index) => {
+      const noteText = marker.getAttribute("data-note") || "";
+      const context = marker.previousSibling ? marker.previousSibling.textContent.slice(-35) : "...";
+      
+      const card = document.createElement("div");
+      card.className = "mini-card mc-blue";
+      card.style.marginBottom = "12px";
+      card.innerHTML = `
+        <div style="font-size:11px; color:var(--muted); margin-bottom:5px;">یادداشت شماره ${index + 1} (متن مجاور: "...${escapeHTML(context)}")</div>
+        <div style="font-weight:bold; font-size:14px; line-height:1.6; white-space:pre-wrap; color:var(--text);">${escapeHTML(noteText)}</div>
+        <div style="margin-top:10px; display:flex; gap:8px;">
+          <button onclick="scrollToMarker(${index})" class="tag tag-blue" style="border:none; cursor:pointer; padding:4px 10px;">🔍 پرش به محل یادداشت</button>
+          <button onclick="deleteMarkerFromList(${index})" class="tag tag-red" style="border:none; cursor:pointer; padding:4px 10px;">❌ حذف</button>
+        </div>
+      `;
+      listContainer.appendChild(card);
+    });
+
+    document.getElementById("all-notes-modal").style.display = "flex";
+  }
+
+  window.scrollToMarker = function(index) {
+    const markers = document.querySelectorAll(".note-marker");
+    if (markers[index]) {
+      closeAllNotesModal();
+      markers[index].scrollIntoView({ behavior: "smooth", block: "center" });
+      
+      const originalBg = markers[index].style.backgroundColor;
+      markers[index].style.backgroundColor = "#ff5252";
+      markers[index].style.transform = "scale(1.4)";
+      
+      setTimeout(() => {
+        markers[index].style.backgroundColor = originalBg;
+        markers[index].style.transform = "scale(1)";
+      }, 1500);
+    }
+  };
+
+  window.deleteMarkerFromList = function(index) {
+    if (confirm("آیا مایل به حذف این یادداشت هستید؟")) {
+      const markers = document.querySelectorAll(".note-marker");
+      if (markers[index]) {
+        markers[index].remove();
+        savePageState();
+        viewAllNotes(); 
+      }
+    }
+  };
+
+  function exportModifiedHTML() {
+    const docClone = document.cloneNode(true);
+    const currentMainHTML = document.querySelector('.main').innerHTML;
+    docClone.querySelector('.main').innerHTML = currentMainHTML;
+    
+    const htmlString = '<!DOCTYPE html>\n' + docClone.documentElement.outerHTML;
+    
+    const blob = new Blob([htmlString], { type: "text/html;charset=utf-8" });
+    const link = document.createElement("a");
+    link.href = URL.createObjectURL(blob);
+    link.download = "hematology_session1_interactive_output.html";
+    link.click();
+  }
+
+  function closeAllNotesModal() {
+    document.getElementById("all-notes-modal").style.display = "none";
+  }
+
+  function escapeHTML(str) {
+    return str.replace(/[&<>'"]/g, 
+      tag => ({
+        '&': '&amp;',
+        '<': '&lt;',
+        '>': '&gt;',
+        "'": '&#39;',
+        '"': '&quot;'
+      }[tag] || tag)
+    );
+  }
+</script>
+
+</body>
+</html>
